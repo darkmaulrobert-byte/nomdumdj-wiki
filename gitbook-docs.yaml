@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Bleach UHC
+  structure:
+    - type: space
+      key: bleach-uhc
+      title: Bleach UHC
+      path: bleach-uhc
+      default: true
+      content:
+        directory: ./
