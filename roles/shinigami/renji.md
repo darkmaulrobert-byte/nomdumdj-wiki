@@ -12,8 +12,6 @@ description: "Camp : Shinigami"
 ➜ <mark style="color:$success;">**Camp**</mark> • <mark style="color:green;">**Shinigami**</mark>
 
 > Objectif : gagner avec les <mark style="color:green;">**Shinigami**</mark>.
->
-> <mark style="color:red;">⚠ Fiche en cours de rédaction : seules quelques précisions sont connues pour l'instant.</mark>
 
 {% endhint %}
 
@@ -21,9 +19,17 @@ description: "Camp : Shinigami"
 
 <p align="center"><mark style="color:$success;"><strong>»</strong></mark> <strong>CAPACITÉS</strong> <mark style="color:$success;"><strong>«</strong></mark></p>
 
-➜ <mark style="color:$success;">**Bankai**</mark>
+➜ <mark style="color:$success;">**Hô Zabimaru**</mark> • `Clic-Droit` • ⌚ : 5 minutes
 
-> À la fin du Bankai de <mark style="color:green;">**Renji**</mark>, l'immobilisation dure **3 secondes**.
+> Zabimaru s'étire et attire vers lui le joueur visé (jusqu'à **20 blocs**).
+
+➜ <mark style="color:$success;">**Sô-ô Zabimaru**</mark> • `Clic-Droit` • ⏳ : 1 minute • ⌚ : 10 minutes
+
+> Un dragon d'os s'enroule autour de lui : <mark style="color:blue;">**Résistance I**</mark> et **15 %** de chance d'esquiver un coup.
+>
+> Tous les **20 coups**, un éclair frappe sa cible et inflige **2**<mark style="color:red;">**❤**</mark>.
+>
+> À la fin, il reste suspendu et charge une boule d'énergie pendant **10 secondes**. L'impact creuse un cratère de **30 blocs** de rayon, immobilise les joueurs présents **3 secondes** et les fait saigner de **0,5**<mark style="color:red;">**❤**</mark> toutes les **10 secondes** pendant **1 minute**.
 
 {% endhint %}
 

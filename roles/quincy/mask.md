@@ -13,23 +13,29 @@ description: "Camp : Quincy"
 
 > Objectif : gagner avec les <mark style="color:red;">**Quincy**</mark>.
 
+➜ <mark style="color:$success;">**Connaissances**</mark> • `Particularités`
+
+> <mark style="color:red;">**Mask**</mark> connaît [<mark style="color:red;">**Jugram**</mark>](jugram.md) ou [<mark style="color:red;">**Yhwach**</mark>](yhwach.md) selon la composition. <mark style="color:red;">**Mask**</mark> peut découvrir un autre <mark style="color:red;">**Quincy**</mark> après **2 minutes** à ses côtés.
+>
+> Voir [Système de liste](liste-quincy.md).
+
 {% endhint %}
 
 {% hint style="info" icon="star" %}
 
 <p align="center"><mark style="color:$success;"><strong>»</strong></mark> <strong>COMPÉTENCES</strong> <mark style="color:$success;"><strong>«</strong></mark></p>
 
-➜ <mark style="color:$success;">**Effets**</mark> • `Passif`
-
-> <mark style="color:red;">**Mask**</mark> dispose de **12**<mark style="color:red;">**❤**</mark> permanents.
->
-> Il connaît aléatoirement <mark style="color:red;">**Jugram**</mark> ou <mark style="color:red;">**Yhwach**</mark> (voir [Système de liste](liste-quincy.md)).
->
-> Il dispose du [Vollständig](vollstandig.md).
-
 ➜ <mark style="color:$success;">**Star Murder Punch**</mark> • `Passif`
 
-> Tous les **15 coups**, les 2 prochains coups de <mark style="color:red;">**Mask**</mark> ignorent le hit delay et infligent **50 %** de dégâts en moins.
+> Tous les **15 coups**, ses **2 coups suivants** ignorent le délai habituel entre deux dégâts, mais infligent **50 % de dégâts en moins**.
+
+➜ <mark style="color:$success;">**Effets**</mark> • `Passif`
+
+> <mark style="color:red;">**Mask**</mark> possède **12**<mark style="color:red;">**❤**</mark>.
+
+➜ <mark style="color:$success;">**Vollständig**</mark> • `Passif`
+
+> Voir [Vollständig](vollstandig.md).
 
 {% endhint %}
 
@@ -37,19 +43,17 @@ description: "Camp : Quincy"
 
 <p align="center"><mark style="color:$success;"><strong>»</strong></mark> <strong>CAPACITÉS</strong> <mark style="color:$success;"><strong>«</strong></mark></p>
 
-➜ <mark style="color:$success;">**Star Technique**</mark> • `Clic-Gauche` pour choisir
+➜ <mark style="color:$success;">**Star Technique**</mark> • `Clic-Gauche` : choisir la technique • ⌚ : 5 minutes
 
-> <mark style="color:red;">**Mask**</mark> choisit l'une de ses trois techniques :
+> * **Star Rocket** : il bondit. S'il atterrit sur un joueur, lui et le joueur sont tous deux immobilisés **1 seconde**.
+> * **Star Eagle Kick** : son prochain coup projette la cible sur **25 blocs** et lui inflige **1**<mark style="color:red;">**❤**</mark>.
+> * **Star Headbutt** : il attire le joueur visé (à moins de **15 blocs**) ; il perd chacun **1**<mark style="color:red;">**❤**</mark>.
 >
-> * **Star Rocket** • ⌚ : **5 minutes** : bond en avant. Si <mark style="color:red;">**Mask**</mark> atterrit sur un joueur, tous deux sont immobilisés **1 seconde**.
-> * **Star Eagle Kick** • ⌚ : **5 minutes** : le prochain coup repousse de **25 blocs** et inflige **1**<mark style="color:red;">**❤**</mark>.
-> * **Star Headbutt** • ⌚ : **5 minutes** : attire la cible, puis <mark style="color:red;">**Mask**</mark> et la cible subissent **1**<mark style="color:red;">**❤**</mark>.
+> Chaque technique a son propre cooldown.
 
-➜ <mark style="color:$success;">**The Superstar**</mark> • ⌚ : 10 minutes
+➜ <mark style="color:$success;">**The Superstar**</mark> • `Clic-Droit` • ⏳ : 1 minute • ⌚ : 10 minutes
 
-> <mark style="color:red;">**Mask**</mark> gagne **2 %** de <mark style="color:blue;">**Résistance**</mark> toutes les **2 secondes** pendant **30 secondes**, jusqu'à **30 %**.
->
-> Sa <mark style="color:blue;">Résistance</mark> redescend ensuite à 0 % en **30 secondes**.
+> Sa <mark style="color:blue;">**Résistance**</mark> augmente toutes les **2 secondes** pendant **30 secondes** jusqu'à **30 %**, puis redescend à zéro pendant les **30 secondes** suivantes.
 
 {% endhint %}
 

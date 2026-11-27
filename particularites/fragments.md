@@ -37,3 +37,5 @@ icon: shapes
 > Chaque récompense légendaire ne peut être obtenue qu'une seule fois.
 
 {% endhint %}
+
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/part-fragments.gif" alt="Fragments de Reiatsu" width="480"><figcaption><p>Illustration : Fragments de Reiatsu.</p></figcaption></figure></div>

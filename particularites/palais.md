@@ -19,3 +19,5 @@ icon: chess-rook
 > Un délai de **5 minutes** est nécessaire avant de pouvoir y retourner.
 
 {% endhint %}
+
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/part-palais.gif" alt="Palais Royal" width="480"><figcaption><p>Illustration : Palais Royal.</p></figcaption></figure></div>

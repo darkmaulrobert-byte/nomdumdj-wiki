@@ -13,33 +13,35 @@ description: "Camp : Quincy"
 
 > Objectif : gagner avec les <mark style="color:red;">**Quincy**</mark>.
 
+➜ <mark style="color:$success;">**Connaissances**</mark> • `Particularités`
+
+> <mark style="color:red;">**Gerard**</mark> connaît [<mark style="color:red;">**Jugram**</mark>](jugram.md) ou [<mark style="color:red;">**Yhwach**</mark>](yhwach.md) selon la composition, et peut découvrir un autre <mark style="color:red;">**Quincy**</mark> après **2 minutes** à ses côtés.
+>
+> Voir [Système de liste](liste-quincy.md).
+
 {% endhint %}
 
 {% hint style="info" icon="heart-pulse" %}
 
 <p align="center"><mark style="color:$success;"><strong>»</strong></mark> <strong>COMPÉTENCES</strong> <mark style="color:$success;"><strong>«</strong></mark></p>
 
-➜ <mark style="color:$success;">**Effets**</mark> • `Passif`
+➜ <mark style="color:$success;">**The Miracle**</mark> • `Passif`
 
-> <mark style="color:red;">**Gerard**</mark> connaît aléatoirement <mark style="color:red;">**Jugram**</mark> ou <mark style="color:red;">**Yhwach**</mark> (voir [Système de liste](liste-quincy.md)).
+> <mark style="color:red;">**Gerard**</mark> commence avec **8**<mark style="color:red;">**❤**</mark> et <mark style="color:$tint;">**Faiblesse I**</mark>. Quand il meurt, « UN MIRACLE EST SURVENU » s'affiche et il réapparaît à **300 blocs** plus loin, plus puissant (3 fois). <mark style="color:red;">**Gerard**</mark> ne réapparaît que si un joueur l'a frappé dans les **30 secondes** précédentes.
 >
-> Il dispose du [Medarion](medarion.md). Son [Vollständig](vollstandig.md) s'active automatiquement à sa **troisième mort**, et non après 200 coups.
+> * **1re mort** : **10**<mark style="color:red;">**❤**</mark> et <mark style="color:cyan;">**Vitesse I**</mark>, son identité est révélée à tous.
+> * **2e mort** : **12**<mark style="color:red;">**❤**</mark>, <mark style="color:cyan;">**Vitesse I**</mark> et <mark style="color:red;">**Force I**</mark>, son pseudo devient « The Miracle ».
+> * **3e mort** : il réapparaît sur place, invincible **5 secondes**, et déclenche son Vollständig : <mark style="color:cyan;">**Vitesse I**</mark>, <mark style="color:red;">**Force I**</mark>, <mark style="color:blue;">**Résistance I**</mark> et **15**<mark style="color:red;">**❤**</mark> pendant **5 minutes**. Ensuite, il meurt définitivement dans une explosion de **15 blocs** (**3**<mark style="color:red;">**❤**</mark>).
+>
+> Un pouvoir qui exécute le tue définitivement, quel que soit le nombre de vies restantes.
+
+➜ <mark style="color:$success;">**Médaillon**</mark> • `Passif`
+
+> Voir [Médaillon](medaillon.md).
 
 ➜ <mark style="color:$success;">**Objets**</mark> • `Inventaire`
 
-> Une épée en diamant **Tranchant III** nommée **"Hoffnung"**.
-
-➜ <mark style="color:$success;">**The Miracle**</mark> • `Passif`
-
-> <mark style="color:red;">**Gerard**</mark> commence la partie avec **8**<mark style="color:red;">**❤**</mark> et <mark style="color:$tint;">**Faiblesse I**</mark>.
->
-> À chaque mort permettant une résurrection, le message **"UN MIRACLE EST SURVENUE"** apparaît et il réapparaît à **300 blocs** de sa mort (sauf à la troisième).
->
-> * **Première mort** : **10**<mark style="color:red;">**❤**</mark> permanents, <mark style="color:cyan;">**Vitesse I**</mark> et identité révélée.
-> * **Deuxième mort** : **12**<mark style="color:red;">**❤**</mark> permanents, <mark style="color:cyan;">**Vitesse I**</mark>, <mark style="color:red;">**Force I**</mark> et pseudo **"The Miracle"**.
-> * **Troisième mort** : réapparition sur place, invincibilité de **5 secondes**, activation du Vollständig, particules multicolores, <mark style="color:cyan;">**Vitesse I**</mark>, <mark style="color:red;">**Force I**</mark>, <mark style="color:blue;">**Résistance I**</mark> et **15**<mark style="color:red;">**❤**</mark> pendant **5 minutes**. À leur terme, <mark style="color:red;">**Gerard**</mark> est éliminé définitivement et provoque une explosion de **15 blocs** infligeant **3**<mark style="color:red;">**❤**</mark> aux joueurs proches. Le message **"The Miracle est mort"** apparaît.
->
-> Une **exécution** empêche toute résurrection. <mark style="color:red;">**Gerard**</mark> ne réapparaît que s'il a été frappé dans les **30 secondes** précédant sa mort.
+> Une épée en diamant **Tranchant III** nommée **« Hoffnung »**.
 
 {% endhint %}
 
@@ -49,11 +51,13 @@ description: "Camp : Quincy"
 
 ➜ <mark style="color:$success;">**Hoffnung**</mark> • `/bl hoffnung`
 
-> Tous les **25 coups**, <mark style="color:red;">**Gerard**</mark> détruit les blocs derrière sa cible. Ses 3 prochains coups infligent chacun **+0,5**<mark style="color:red;">**❤**</mark> de dégâts supplémentaires.
+> Active ou désactive l'élan de Hoffnung : tous les **25 coups**, il tranche les blocs derrière sa cible et ses **3 coups suivants** infligent **0,5**<mark style="color:red;">**❤**</mark> supplémentaire.
 
-➜ <mark style="color:$success;">**Heilig Bogen**</mark> • ⌚ : 8 minutes
+➜ <mark style="color:$success;">**Heilig Bogen**</mark> • `Clic-Droit` • ⌚ : 8 minutes
 
-> <mark style="color:red;">**Gerard**</mark> tire une flèche rouge qui traverse les joueurs et détruit les blocs sur **25 blocs** de longueur et 15 de largeur. Elle inflige **2**<mark style="color:red;">**❤**</mark> de dégâts et laisse des flammes au sol.
+> Une immense flèche rouge de particules traverse les joueurs et détruit tous les blocs sur **25 blocs** de long et **15 blocs** de large.
+>
+> Elle inflige **2**<mark style="color:red;">**❤**</mark> et laisse des flammes au sol.
 
 {% endhint %}
 

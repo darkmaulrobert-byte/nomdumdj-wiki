@@ -9,9 +9,9 @@ description: "Camp : Arrancar"
 
 <p align="center"><mark style="color:$success;"><strong>»</strong></mark> <strong>IDENTITÉ</strong> <mark style="color:$success;"><strong>«</strong></mark></p>
 
-➜ <mark style="color:$success;">**Camp**</mark> • <mark style="color:purple;">**Arrancar**</mark>
+➜ <mark style="color:$success;">**Camp**</mark> • <mark style="color:blue;">**Arrancar**</mark>
 
-> Objectif : gagner avec les <mark style="color:purple;">**Arrancar**</mark>.
+> Objectif : gagner en duo avec son partenaire <mark style="color:blue;">**Arrancar**</mark>.
 
 {% endhint %}
 
@@ -21,23 +21,15 @@ description: "Camp : Arrancar"
 
 ➜ <mark style="color:$success;">**Effets**</mark> • `Passif`
 
-> <mark style="color:purple;">**Harribel**</mark> dispose de <mark style="color:cyan;">**Vitesse I**</mark> et de <mark style="color:red;">**Force I**</mark> permanents.
+> <mark style="color:blue;">**Harribel**</mark> possède <mark style="color:cyan;">**Vitesse I**</mark> et <mark style="color:red;">**Force I**</mark> en permanence.
 >
-> Elle connaît l'identité de [<mark style="color:purple;">**Grimmjow**</mark>](grimmjow/README.md) et dispose d'un **tracker permanent** vers lui.
+> <mark style="color:blue;">**Harribel**</mark> régénère **0,5**<mark style="color:red;">**❤**</mark> toutes les **5 secondes** dans l'eau.
+>
+> <mark style="color:blue;">**Harribel**</mark> connaît [<mark style="color:blue;">**Grimmjow**</mark>](grimmjow.md) et obtient un traqueur sur lui en permanence.
 
 ➜ <mark style="color:$success;">**Objets**</mark> • `Inventaire`
 
-> Un livre **Depth Strider III**.
->
-> Une épée en diamant **Tranchant III** nommée **"Tiburón"**.
-
-➜ <mark style="color:$success;">**Maîtresse des eaux**</mark> • `Passif`
-
-> <mark style="color:purple;">**Harribel**</mark> récupère **0,5**<mark style="color:red;">**❤**</mark> toutes les **5 secondes** lorsqu'elle est dans l'eau.
-
-➜ <mark style="color:$success;">**Tiburón**</mark> • `/bl tiburon`
-
-> Tous les **15 coups**, <mark style="color:purple;">**Harribel**</mark> crée une source d'eau sous sa cible.
+> Une épée en diamant **Tranchant III** nommée **« Tiburón »**.
 
 {% endhint %}
 
@@ -45,21 +37,25 @@ description: "Camp : Arrancar"
 
 <p align="center"><mark style="color:$success;"><strong>»</strong></mark> <strong>CAPACITÉS</strong> <mark style="color:$success;"><strong>«</strong></mark></p>
 
-➜ <mark style="color:$success;">**Ola Azul**</mark> • ⌚ : 5 minutes
+➜ <mark style="color:$success;">**Tiburón**</mark> • `/bl tiburon`
 
-> <mark style="color:purple;">**Harribel**</mark> lance une vague de **30 blocs** de longueur et 10 de largeur.
+> Active ou désactive les sources : tous les **15 coups**, une source d'eau apparaît sous sa cible.
+
+➜ <mark style="color:$success;">**Ola Azul**</mark> • `Clic-Droit` • ⌚ : 5 minutes
+
+> Une vague de sources d'eau de **30 blocs** sur **10 blocs** de large déferle devant elle : les joueurs touchés reçoivent <mark style="color:purple;">**Lenteur I**</mark> pendant **30 secondes** et sont immobilisés **3 secondes**. Pendant l'immobilisation, personne ne peut les frapper.
+
+➜ <mark style="color:$success;">**Resurrección**</mark> • `Clic-Droit`
+
+> Active ou désactive sa Resurrección. Elle puise dans une banque de **5 minutes**, qui gagne **30 secondes** à chaque élimination et **15 secondes** à chaque assistance.
 >
-> Les joueurs touchés reçoivent <mark style="color:purple;">**Lenteur III**</mark> pendant **30 secondes** et sont immobilisés **3 secondes**, durant lesquelles ils ne peuvent pas être frappés.
+> * **Pendant la forme** : particules d'eau, **10 %** de <mark style="color:cyan;">**Vitesse**</mark>, soin de **0,5**<mark style="color:red;">**❤**</mark> toutes les **3 secondes** dans l'eau et une source sous sa cible tous les **10 coups**.
 
-➜ <mark style="color:$success;">**Resurrección**</mark> • `Banque de temps`
+➜ <mark style="color:$success;">**Cascada**</mark> • `Clic-Droit` • ⏳ : 20 secondes • ⌚ : 8 minutes
 
-> <mark style="color:purple;">**Harribel**</mark> dispose d'une banque de temps de **5 minutes**, augmentée de **30 secondes** par élimination et de **15 secondes** par assistance.
+> Une bulle d'eau de **15 blocs** de diamètre se forme dans le ciel et emporte les joueurs à moins de **15 blocs**, elle comprise.
 >
-> Pendant sa Resurrección, elle est entourée de particules d'eau, gagne **+10 %** de <mark style="color:cyan;">**Vitesse**</mark>, récupère **0,5**<mark style="color:red;">**❤**</mark> toutes les **3 secondes** dans l'eau et crée une source d'eau sous sa cible tous les **10 coups**.
-
-➜ <mark style="color:$success;">**Cascada**</mark> • ⌚ : 8 minutes
-
-> <mark style="color:purple;">**Harribel**</mark> téléporte sa cible dans une bulle d'eau à **15 blocs** de hauteur pendant **20 secondes**, sans dégâts de chute au retour.
+> Au bout de **20 secondes**, la bulle disparaît et personne ne subit de dégâts de chute.
 
 {% endhint %}
 

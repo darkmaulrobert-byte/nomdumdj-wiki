@@ -16,3 +16,5 @@ icon: gem
 > [<mark style="color:orange;">**Aizen**</mark>](../roles/solos/aizen.md) doit le récupérer pour renforcer son rôle (voir [Aizen](../roles/solos/aizen.md)).
 
 {% endhint %}
+
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/part-hogyoku.gif" alt="Hōgyoku" width="480"><figcaption><p>Illustration : Hōgyoku.</p></figcaption></figure></div>

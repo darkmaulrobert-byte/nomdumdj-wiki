@@ -13,6 +13,12 @@ description: "Camp : Quincy"
 
 > Objectif : gagner avec les <mark style="color:red;">**Quincy**</mark>.
 
+➜ <mark style="color:$success;">**Connaissances**</mark> • `Particularités`
+
+> <mark style="color:red;">**Lille Barro**</mark> connaît [<mark style="color:red;">**Jugram**</mark>](jugram.md) ou [<mark style="color:red;">**Yhwach**</mark>](yhwach.md) selon la composition, et peut découvrir un autre <mark style="color:red;">**Quincy**</mark> après **2 minutes** à ses côtés.
+>
+> Voir [Système de liste](liste-quincy.md).
+
 {% endhint %}
 
 {% hint style="info" icon="crosshairs" %}
@@ -21,28 +27,19 @@ description: "Camp : Quincy"
 
 ➜ <mark style="color:$success;">**Effets**</mark> • `Passif`
 
-> <mark style="color:red;">**Lille Barro**</mark> dispose de <mark style="color:cyan;">**Vitesse I**</mark> et de **12**<mark style="color:red;">**❤**</mark> permanents.
->
-> Il connaît aléatoirement <mark style="color:red;">**Jugram**</mark> ou <mark style="color:red;">**Yhwach**</mark> (voir [Système de liste](liste-quincy.md)).
->
-> Il dispose du [Vollständig](vollstandig.md) et du [Medarion](medarion.md).
+> <mark style="color:red;">**Lille Barro**</mark> possède <mark style="color:cyan;">**Vitesse I**</mark> en permanence et **12**<mark style="color:red;">**❤**</mark>.
+
+➜ <mark style="color:$success;">**Vollständig**</mark> • `Passif`
+
+> Voir [Vollständig](vollstandig.md).
+
+➜ <mark style="color:$success;">**Médaillon**</mark> • `Passif`
+
+> Voir [Médaillon](medaillon.md).
 
 ➜ <mark style="color:$success;">**Objets**</mark> • `Inventaire`
 
-> Un arc **Power III, Infinity** nommé **"Diagramm"**.
-
-➜ <mark style="color:$success;">**Diagramm**</mark> • `Passif`
-
-> Les flèches de <mark style="color:red;">**Lille Barro**</mark> infligent des dégâts supplémentaires selon la distance :
-
-| Distance | Dégâts supplémentaires |
-| --- | --- |
-| 0 à 10 blocs | +0,5❤ |
-| 10 à 20 blocs | +1❤ |
-| 20 à 30 blocs | +1,5❤ |
-| 30 à 40 blocs | +1,5❤ |
-| 40 à 50 blocs | +2❤ |
-| 50 blocs et plus | +2,5❤ |
+> Un arc **Puissance III** et **Infinité** nommé **« Diagramm »**.
 
 {% endhint %}
 
@@ -50,15 +47,17 @@ description: "Camp : Quincy"
 
 <p align="center"><mark style="color:$success;"><strong>»</strong></mark> <strong>CAPACITÉS</strong> <mark style="color:$success;"><strong>«</strong></mark></p>
 
-➜ <mark style="color:$success;">**The X-Axis**</mark> • ⌚ : 8 minutes
+➜ <mark style="color:$success;">**Diagramm**</mark> • `Arc Diagramm`
 
-> La prochaine flèche de <mark style="color:red;">**Lille Barro**</mark> traverse les blocs et les joueurs sur **50 blocs**. Chaque joueur touché subit **3**<mark style="color:red;">**❤**</mark> de dégâts.
+> Ses flèches infligent des dégâts supplémentaires selon la distance : **0,5**<mark style="color:red;">**❤**</mark> (0-**10 blocs**), **1**<mark style="color:red;">**❤**</mark> (10-20), **1,5**<mark style="color:red;">**❤**</mark> (20-40), **2**<mark style="color:red;">**❤**</mark> (40-50), **2,5**<mark style="color:red;">**❤**</mark> (**50 blocs** ou plus).
 
-➜ <mark style="color:$success;">**Jeliel**</mark> • ⌚ : 10 minutes
+➜ <mark style="color:$success;">**The X-Axis**</mark> • `Clic-Droit` • ⌚ : 8 minutes
 
-> Pendant **1 minute**, <mark style="color:red;">**Lille Barro**</mark> obtient <mark style="color:cyan;">**Vitesse II**</mark> et une **immunité aux projectiles**.
->
-> Il devient invisible pendant **1 seconde** toutes les **5 secondes** et peut continuer à frapper.
+> Sa prochaine flèche devient un rayon qui traverse tout sur **50 blocs**, blocs et joueurs. Chaque joueur touché subit **3**<mark style="color:red;">**❤**</mark>.
+
+➜ <mark style="color:$success;">**Jeliel**</mark> • `Clic-Droit` • ⏳ : 1 minute • ⌚ : 10 minutes
+
+> Pendant **1 minute**, il gagne <mark style="color:cyan;">**Vitesse II**</mark>. Toutes les **5 secondes**, il disparaît **1 seconde** : pendant cette seconde, il est invincible et peut frapper.
 
 {% endhint %}
 

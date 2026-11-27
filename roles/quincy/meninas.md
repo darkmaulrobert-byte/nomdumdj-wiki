@@ -13,6 +13,12 @@ description: "Camp : Quincy"
 
 > Objectif : gagner avec les <mark style="color:red;">**Quincy**</mark>.
 
+➜ <mark style="color:$success;">**Connaissances**</mark> • `Particularités`
+
+> <mark style="color:red;">**Meninas**</mark> connaît [<mark style="color:red;">**Jugram**</mark>](jugram.md) ou [<mark style="color:red;">**Yhwach**</mark>](yhwach.md) selon la composition, et peut découvrir un autre <mark style="color:red;">**Quincy**</mark> après **2 minutes** à ses côtés.
+>
+> Voir [Système de liste](liste-quincy.md).
+
 {% endhint %}
 
 {% hint style="info" icon="dumbbell" %}
@@ -21,11 +27,11 @@ description: "Camp : Quincy"
 
 ➜ <mark style="color:$success;">**Effets**</mark> • `Passif`
 
-> <mark style="color:red;">**Meninas**</mark> dispose de <mark style="color:red;">**Force I**</mark> la nuit.
->
-> Elle connaît aléatoirement <mark style="color:red;">**Jugram**</mark> ou <mark style="color:red;">**Yhwach**</mark> (voir [Système de liste](liste-quincy.md)).
->
-> Elle dispose du [Vollständig](vollstandig.md).
+> De nuit, elle possède <mark style="color:red;">**Force I**</mark>.
+
+➜ <mark style="color:$success;">**Vollständig**</mark> • `Passif`
+
+> Voir [Vollständig](vollstandig.md).
 
 {% endhint %}
 
@@ -33,17 +39,17 @@ description: "Camp : Quincy"
 
 <p align="center"><mark style="color:$success;"><strong>»</strong></mark> <strong>CAPACITÉS</strong> <mark style="color:$success;"><strong>«</strong></mark></p>
 
-➜ <mark style="color:$success;">**Dumbbell Duster Baton Beat**</mark> • ⌚ : 8 minutes
+➜ <mark style="color:$success;">**Dumbbell Duster Baton Beat**</mark> • `Clic-Droit` • ⏳ : 30 secondes • ⌚ : 8 minutes
 
-> Pendant **30 secondes**, tous les **5 coups**, le prochain coup de <mark style="color:red;">**Meninas**</mark> peut atteindre **4 blocs** et inflige **+0,5**<mark style="color:red;">**❤**</mark> supplémentaire.
+> Son prochain coup porte jusqu'à **4 blocs**. Pendant **30 secondes**, tous les **5 coups**, son coup suivant porte jusqu'à **4 blocs** et inflige **0,5**<mark style="color:red;">**❤**</mark> supplémentaire.
 
-➜ <mark style="color:$success;">**Diamond Push**</mark> • ⌚ : 5 minutes
+➜ <mark style="color:$success;">**Diamond Push**</mark> • `Clic-Droit` • ⌚ : 5 minutes
 
-> Le prochain joueur frappé par <mark style="color:red;">**Meninas**</mark> est projeté à **250 blocs** de hauteur, sans dégâts de chute.
+> Le prochain joueur qu'elle frappe est projeté à **250 blocs** de hauteur, puis redescend sans dégâts de chute.
 
-➜ <mark style="color:$success;">**The Power**</mark> • ⌚ : 8 minutes
+➜ <mark style="color:$success;">**The Power**</mark> • `Clic-Droit` • ⏳ : 5 secondes • ⌚ : 8 minutes
 
-> Le joueur ciblé ne peut plus frapper <mark style="color:red;">**Meninas**</mark> pendant **5 secondes**.
+> Le joueur visé (à moins de **20 blocs**) ne peut plus la frapper pendant **5 secondes**.
 
 {% endhint %}
 

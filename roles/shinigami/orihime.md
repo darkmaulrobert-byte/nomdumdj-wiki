@@ -13,25 +13,25 @@ description: "Camp : Shinigami"
 
 > Objectif : gagner avec les <mark style="color:green;">**Shinigami**</mark>.
 
+➜ <mark style="color:$success;">**Connaissances**</mark> • `Particularités`
+
+> <mark style="color:green;">**Orihime**</mark> connaît [<mark style="color:green;">**Ichigo**</mark>](ichigo.md).
+
 {% endhint %}
 
 {% hint style="info" icon="flower" %}
 
 <p align="center"><mark style="color:$success;"><strong>»</strong></mark> <strong>COMPÉTENCES</strong> <mark style="color:$success;"><strong>«</strong></mark></p>
 
-➜ <mark style="color:$success;">**Effets**</mark> • `Passif`
-
-> <mark style="color:green;">**Orihime**</mark> connaît l'identité d'<mark style="color:green;">**Ichigo**</mark> dès l'annonce des rôles.
-
 ➜ <mark style="color:$success;">**Santen Kesshun**</mark> • `Passif`
 
-> <mark style="color:green;">**Orihime**</mark> est insensible à tous les pouvoirs.
+> <mark style="color:green;">**Orihime**</mark> est **immunisée** contre les pouvoirs des autres joueurs. Les coups d'épée et les flèches normales la touchent.
 
 ➜ <mark style="color:$success;">**Shun Shun Rikka**</mark> • `Passif`
 
-> À partir de **40 minutes**, six fleurs rouges apparaissent sur les arbres de la **Roofed Forest** : **"Ayame"**, **"Baigon"**, **"Hinagiku"**, **"Lily"**, **"Shun'ô"** et **"Tsubaki"**. <mark style="color:green;">**Orihime**</mark> les récupère en faisant `Clic-Droit` dessus.
+> Ses six pétales (**Ayame**, **Baigon**, **Hinagiku**, **Lily**, **Shun'ô**, **Tsubaki**) sont cachés. À partir de **40 minutes**, des fleurs rouges éclosent au sommet des arbres de la **Roofed Forest** : <mark style="color:green;">**Orihime**</mark> les récupère au clic droit.
 >
-> Dès **60 minutes**, elle reçoit les coordonnées d'un pétale toutes les **10 minutes**.
+> À partir de **60 minutes**, elle reçoit les coordonnées d'un pétale toutes les **10 minutes**.
 
 {% endhint %}
 
@@ -39,33 +39,35 @@ description: "Camp : Shinigami"
 
 <p align="center"><mark style="color:$success;"><strong>»</strong></mark> <strong>CAPACITÉS</strong> <mark style="color:$success;"><strong>«</strong></mark></p>
 
-➜ <mark style="color:$success;">**Koten Zanshun**</mark> • `Pétales : Baigon et Hinagiku`
+➜ <mark style="color:$success;">**Koten Zanshun**</mark> • `Pétales Baigon et Hinagiku`
 
-> Lorsqu'un joueur meurt, <mark style="color:green;">**Orihime**</mark> reçoit un message cliquable lui permettant de le **réanimer**.
+> À la mort d'un joueur, elle reçoit un message privé cliquable pour le **réanimer**. <mark style="color:green;">**Orihime**</mark> a **10 secondes** pour choisir.
+>
+> Le joueur revient à l'endroit de sa mort avec tout son équipement et **10**<mark style="color:red;">**❤**</mark>.
 >
 > <mark style="color:red;">⚠ Utilisable </mark><mark style="color:red;">**une seule fois par partie**</mark><mark style="color:red;">.</mark>
 
-➜ <mark style="color:$success;">**Shiten Kôshun**</mark> • `Pétales : Tsubaki et Lily` • ⌚ : 5 minutes
+➜ <mark style="color:$success;">**Shiten Kôshun**</mark> • `Pétales Tsubaki et Lily` • ⏳ : 30 secondes • ⌚ : 5 minutes
 
-> <mark style="color:green;">**Orihime**</mark> crée un bouclier de particules jaunes autour de sa cible. Celle-ci récupère **4**<mark style="color:red;">**❤**</mark> et ses pommes en or lui confèrent **3**<mark style="color:red;">**❤**</mark> d'<mark style="color:yellow;">absorption</mark> pendant **30 secondes**.
+> Un bouclier jaune entoure le joueur visé à moins de **15 blocs** (pas elle-même) et le soigne de **4**<mark style="color:red;">**❤**</mark>.
 >
-> Un joueur qui frappe la cible subit **1**<mark style="color:red;">**❤**</mark> de dégâts toutes les **5 secondes** pendant **10 secondes**.
+> Pendant **30 secondes**, ses pommes en or donnent **3❤ d'absorption**.
 >
 > <mark style="color:green;">**Orihime**</mark> perd **2**<mark style="color:red;">**❤**</mark> à l'activation.
 
-➜ <mark style="color:$success;">**Sôten Kisshun**</mark> • `Pétales : Shun'ô et Ayame`
+➜ <mark style="color:$success;">**Sôten Kisshun**</mark> • `Pétales Shun'ô et Ayame`
 
-> Les joueurs situés à **15 blocs** d'<mark style="color:green;">**Orihime**</mark> retrouvent leur état, leur équipement et leur vie d'il y a **30 secondes**.
+> Les joueurs à moins de **15 blocs** (elle comprise) reviennent **30 secondes** en arrière : position, vie et équipement.
 >
-> Les joueurs morts durant cet intervalle reviennent à leur position d'il y a **30 secondes**.
+> Les joueurs morts dans cette zone depuis **30 secondes** reviennent aussi. Les objets lâchés depuis disparaissent du sol et des inventaires qui les ont ramassés.
 >
 > <mark style="color:red;">⚠ Utilisable </mark><mark style="color:red;">**une seule fois par partie**</mark><mark style="color:red;">.</mark>
 
-➜ <mark style="color:$success;">**Rokuten Shishun**</mark> • `Les 6 pétales`
+➜ <mark style="color:$success;">**Rokuten Shishun**</mark> • `Les six pétales`
 
-> Après **10 secondes** de canalisation, <mark style="color:green;">**Orihime**</mark> doit viser <mark style="color:red;">**Yhwach**</mark> pour lui retirer la puissance du [Roi Spirituel](../../particularites/roi.md).
+> Canalisation immobile de **10 secondes**, puis elle vise un joueur à moins de **20 blocs**. S'il s'agit de [<mark style="color:red;">**Yhwach**</mark>](../quincy/yhwach.md), il perd la puissance du Roi Spirituel.
 >
-> Elle perd définitivement **5**<mark style="color:red;">**❤**</mark> et **tous ses pouvoirs**, même si elle se trompe de cible. Dans ce cas, la capacité ne peut pas être réutilisée.
+> Quelle que soit la cible, elle perd **5**<mark style="color:red;">**❤**</mark> de façon permanente et tous ses pouvoirs.
 >
 > <mark style="color:red;">⚠ Utilisable </mark><mark style="color:red;">**une seule fois par partie**</mark><mark style="color:red;">.</mark>
 

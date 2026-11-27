@@ -21,17 +21,17 @@ description: "Camp : Solos"
 
 ➜ <mark style="color:$success;">**Effets**</mark> • `Passif`
 
-> <mark style="color:orange;">**Aizen**</mark> dispose de <mark style="color:red;">**Force I**</mark> permanent et de **2**<mark style="color:red;">**❤**</mark> d'<mark style="color:yellow;">absorption</mark> permanents qui se régénèrent toutes les **2 minutes**.
+> <mark style="color:orange;">**Aizen**</mark> possède <mark style="color:red;">**Force I**</mark> en permanence et **2❤ d'absorption** qui reviennent **2 minutes** après les avoir perdus.
 >
-> Il obtient <mark style="color:blue;">**Résistance I**</mark> lorsqu'il passe sous **5**<mark style="color:red;">**❤**</mark>.
-
-➜ <mark style="color:$success;">**Objets**</mark> • `Inventaire`
-
-> Une épée en diamant **Tranchant III** nommée **"Kyōka Suigetsu"**.
+> Sous **5**<mark style="color:red;">**❤**</mark>, il gagne <mark style="color:blue;">**Résistance I**</mark>.
 
 ➜ <mark style="color:$success;">**Hōgyoku**</mark> • `Passif`
 
-> En éliminant le détenteur du [Hōgyoku](../../particularites/hogyoku.md), <mark style="color:orange;">**Aizen**</mark> gagne **2**<mark style="color:red;">**❤**</mark> supplémentaires et son seuil de <mark style="color:blue;">**Résistance I**</mark> passe à **7**<mark style="color:red;">**❤**</mark>.
+> S'il tue le détenteur du **Hōgyoku**, le seuil de sa <mark style="color:blue;">**Résistance I**</mark> passe à **7**<mark style="color:red;">**❤**</mark> et il gagne **2**<mark style="color:red;">**❤**</mark> supplémentaires. <mark style="color:orange;">**Aizen**</mark> ne peut pas le recevoir au tirage.
+
+➜ <mark style="color:$success;">**Objets**</mark> • `Inventaire`
+
+> Une épée en diamant **Tranchant III** nommée **« Kyōka Suigetsu »**.
 
 {% endhint %}
 
@@ -39,25 +39,17 @@ description: "Camp : Solos"
 
 <p align="center"><mark style="color:$success;"><strong>»</strong></mark> <strong>CAPACITÉS</strong> <mark style="color:$success;"><strong>«</strong></mark></p>
 
-➜ <mark style="color:$success;">**Hypnose Absolue**</mark> • `Clic-Droit` • ⌚ : 10 minutes
+➜ <mark style="color:$success;">**Hypnose absolue**</mark> • `Clic-Droit` • ⏳ : 20 secondes • ⌚ : 10 minutes
 
-> <mark style="color:orange;">**Aizen**</mark> hypnotise sa cible pendant **20 secondes**. Celle-ci voit de faux joueurs et des clones d'<mark style="color:orange;">**Aizen**</mark> à intervalles irréguliers, ainsi que de faux dégâts sur son affichage de vie.
+> Le joueur visé (à moins de **20 blocs**) voit, pendant **20 secondes**, de faux joueurs et ses clones autour de lui, et subit de faux dégâts.
 >
-> Pendant toute la durée du pouvoir, <mark style="color:orange;">**Aizen**</mark> devient **invincible 1 seconde toutes les 5 secondes**.
+> Ces illusions sont visibles par lui seul et ne lui retirent aucune vraie vie.
 
-➜ <mark style="color:$success;">**Hadō n°90 : Kurohitsugi**</mark> • ⌚ : 5 minutes
+➜ <mark style="color:$success;">**Hadō**</mark> • `Clic-Gauche` : changer de Hadō • `Clic-Droit` : lancer
 
-> Un cercueil noir apparaît autour de la cible de <mark style="color:orange;">**Aizen**</mark>, qui reçoit <mark style="color:purple;">**Lenteur II**</mark> pendant **10 secondes** et <mark style="color:$tint;">**Faiblesse I**</mark> pendant **1 minute**.
-
-➜ <mark style="color:$success;">**Hadō n°99 : Goryūtenmetsu**</mark> • ⌚ : 15 minutes
-
-> Après **3 secondes** d'immobilité, <mark style="color:orange;">**Aizen**</mark> invoque **5 dragons** de particules violettes dans une zone de **10 blocs** de rayon et **20 blocs** de longueur devant lui.
+> **Hadō n°90 — Kurohitsugi** (**5 minutes**) : un cercueil noir se referme sur le joueur visé (à moins de **20 blocs**) : <mark style="color:purple;">**Lenteur II**</mark> pendant **10 secondes** et <mark style="color:$tint;">**Faiblesse I**</mark> pendant **1 minute**.
 >
-> Les blocs sont détruits et les joueurs touchés perdent **2**<mark style="color:red;">**❤**</mark> de vie maximale pendant **5 minutes**.
->
-> <mark style="color:orange;">**Aizen**</mark> gagne **0,5**<mark style="color:red;">**❤**</mark> supplémentaire par joueur touché pendant **5 minutes**.
->
-> <mark style="color:red;">⚠ Utilisable </mark><mark style="color:red;">**2 fois par partie**</mark><mark style="color:red;">.</mark>
+> * **Hadō n°99 — Goryūtenmetsu (15 minutes, deux fois par partie)** : canalisation immobile de **3 secondes**, puis cinq dragons violets jaillissent devant lui sur **25 blocs**. Chaque joueur touché perd **2**<mark style="color:red;">**❤**</mark> pendant **5 minutes** et il gagne **0,5**<mark style="color:red;">**❤**</mark> supplémentaire par cible pour la même durée.
 
 {% endhint %}
 
