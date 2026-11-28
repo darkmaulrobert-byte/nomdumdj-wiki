@@ -55,7 +55,7 @@ description: "Camp : Shinigami"
 >
 > **Exécution** : un croissant achève un joueur à **2**<mark style="color:red;">**❤**</mark> ou moins
 >
-> <mark style="color:red;">⚠ Ce Bankai ne peut pas être volé par un [Médaillon](../quincy/medaillon.md).</mark>
+> <mark style="color:red;">⚠ Ce Bankai ne peut pas être volé par un [Médaillon](../quincy/particularites/medaillon.md).</mark>
 
 {% endhint %}
 

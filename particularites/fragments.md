@@ -18,24 +18,20 @@ icon: shapes
 
 {% endhint %}
 
-{% hint style="info" icon="shapes" %}
+<h3 align="center"><mark style="color:$success;"><strong>»</strong></mark> <mark style="color:green;">Commun</mark> <mark style="color:$success;"><strong>«</strong></mark></h3>
 
-<p align="center"><mark style="color:$success;"><strong>»</strong></mark> <strong>RÉCOMPENSES</strong> <mark style="color:$success;"><strong>«</strong></mark></p>
+<table data-view="cards"><thead><tr><th align="center"></th></tr></thead><tbody><tr><td align="center"><p><mark style="color:green;"><strong>Blocs infinis</strong></mark></p><p>Une pile de cobblestone qui ne s'épuise jamais.</p></td></tr><tr><td align="center"><p><mark style="color:green;"><strong>Pommes d'or</strong></mark></p><p><strong>5</strong> pommes en or.</p></td></tr><tr><td align="center"><p><mark style="color:green;"><strong>Traqueur</strong></mark></p><p>Une boussole qui indique un joueur.</p></td></tr></tbody></table>
 
-➜ <mark style="color:$success;">**Commun**</mark>
+<h3 align="center"><mark style="color:$success;"><strong>»</strong></mark> <mark style="color:blue;">Rare</mark> <mark style="color:$success;"><strong>«</strong></mark></h3>
 
-> Un bloc de cobblestone infini, 5 pommes en or ou un tracker.
+<table data-view="cards"><thead><tr><th align="center"></th></tr></thead><tbody><tr><td align="center"><p><mark style="color:blue;"><strong>Spec effet</strong></mark></p><p>Un objet qui révèle les effets du joueur visé.</p></td></tr><tr><td align="center"><p><mark style="color:blue;"><strong>Rôle aléatoire</strong></mark></p><p>Le rôle d'un joueur choisi au hasard.</p></td></tr><tr><td align="center"><p><mark style="color:blue;"><strong>Liste de pseudos</strong></mark></p><p><strong>3</strong> pseudos, dont l'un a le rôle indiqué.</p></td></tr></tbody></table>
 
-➜ <mark style="color:$success;">**Rare**</mark>
+<h3 align="center"><mark style="color:$success;"><strong>»</strong></mark> <mark style="color:yellow;">Légendaire</mark> <mark style="color:$success;"><strong>«</strong></mark></h3>
 
-> Un **Spec effet** (objet révélant les effets du joueur visé), le rôle d'un joueur aléatoire ou une liste de 3 pseudos contenant le rôle de l'un d'entre eux.
+<table data-view="cards"><thead><tr><th align="center"></th></tr></thead><tbody><tr><td align="center"><p><mark style="color:yellow;"><strong>Cooldowns</strong></mark></p><p>Cooldowns réduits de <strong>15 %</strong>.</p></td></tr><tr><td align="center"><p><mark style="color:yellow;"><strong>NoFall</strong></mark></p><p>Plus aucun dégât de chute.</p></td></tr><tr><td align="center"><p><mark style="color:yellow;"><strong>Force</strong></mark></p><p><strong>5 %</strong> de <mark style="color:red;"><strong>Force</strong></mark>.</p></td></tr><tr><td align="center"><p><mark style="color:yellow;"><strong>Vitesse</strong></mark></p><p><strong>5 %</strong> de <mark style="color:cyan;"><strong>Vitesse</strong></mark>.</p></td></tr><tr><td align="center"><p><mark style="color:yellow;"><strong>Résistance</strong></mark></p><p><strong>5 %</strong> de <mark style="color:blue;"><strong>Résistance</strong></mark>.</p></td></tr></tbody></table>
 
-➜ <mark style="color:$success;">**Légendaire**</mark>
-
-> Réduction des cooldowns de **15 %**, NoFall permanent, **5 %** de <mark style="color:red;">**Force**</mark>, **5 %** de <mark style="color:cyan;">**Vitesse**</mark> ou **5 %** de <mark style="color:blue;">**Résistance**</mark>.
->
-> Chaque récompense légendaire ne peut être obtenue qu'une seule fois.
-
+{% hint style="warning" %}
+Chaque récompense **légendaire** ne peut être obtenue qu'**une seule fois**.
 {% endhint %}
 
 <div data-with-frame="true"><figure><img src="../.gitbook/assets/part-fragments.gif" alt="Fragments de Reiatsu" width="480"><figcaption><p>Illustration : Fragments de Reiatsu.</p></figcaption></figure></div>

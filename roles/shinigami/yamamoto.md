@@ -56,7 +56,7 @@ description: "Camp : Shinigami"
 > * **Minami** : à la fin, **3 Wither squelettes** apparaissent, plus **1** par élimination de <mark style="color:green;">**Yamamoto**</mark>. Leurs coups enflamment. Ils restent **1 minute**.
 > * **Kita** : réutiliser l'objet pendant le Bankai lance une vague circulaire de lave qui s'étend jusqu'à **10 blocs** puis disparaît.
 >
-> <mark style="color:red;">⚠ Ce Bankai ne peut pas être volé par un [Médaillon](../quincy/medaillon.md).</mark>
+> <mark style="color:red;">⚠ Ce Bankai ne peut pas être volé par un [Médaillon](../quincy/particularites/medaillon.md).</mark>
 
 {% endhint %}
 

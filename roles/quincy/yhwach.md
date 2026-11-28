@@ -17,7 +17,7 @@ description: "Camp : Quincy"
 
 > <mark style="color:red;">**Yhwach**</mark> connaît [<mark style="color:red;">**Jugram**</mark>](jugram.md) et découvre les autres <mark style="color:red;">**Quincy**</mark> après **2 minutes** à leurs côtés.
 >
-> Voir [Système de liste](liste-quincy.md).
+> Voir [Système de liste](particularites/liste-quincy.md).
 
 {% endhint %}
 
@@ -47,7 +47,7 @@ description: "Camp : Quincy"
 
 ➜ <mark style="color:$success;">**Aoi Honō**</mark> • `Clic-Droit` • ⏳ : 30 secondes • ⌚ : 5 minutes
 
-> Pendant **30 secondes**, les joueurs qu'il frappe s'enflamment de flammes bleues (visibles en bleu sous Lunar Client).
+> Pendant **30 secondes**, les joueurs qu'il frappe s'enflamment de flammes bleues ([visibles en bleu sous Lunar Client](../../informations/lunar-client.md#surbrillance)).
 
 ➜ <mark style="color:$success;">**Blut Vene Anhaben**</mark> • `Clic-Droit` • ⏳ : 5 secondes • ⌚ : 5 minutes
 

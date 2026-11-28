@@ -8,9 +8,9 @@ icon: scroll
 
 <p align="center"><mark style="color:$success;"><strong>»</strong></mark> <strong>FONCTIONNEMENT</strong> <mark style="color:$success;"><strong>«</strong></mark></p>
 
-> À partir de **45 minutes**, toutes les **3 minutes**, un <mark style="color:red;">**Quincy**</mark> aléatoire reçoit un Schrift ([<mark style="color:red;">**Yhwach**</mark>](yhwach.md) est exclu). Le message **"Vous recevez le Schrift …"** apparaît.
+> À partir de **45 minutes**, toutes les **3 minutes**, un <mark style="color:red;">**Quincy**</mark> aléatoire reçoit un Schrift ([<mark style="color:red;">**Yhwach**</mark>](../yhwach.md) est exclu). Le message **"Vous recevez le Schrift …"** apparaît.
 >
-> Les bonus cessent à la mort de [<mark style="color:red;">**Yhwach**</mark>](yhwach.md) ou à sa fusion avec le [Roi Spirituel](../../particularites/roi.md).
+> Les bonus cessent à la mort de [<mark style="color:red;">**Yhwach**</mark>](../yhwach.md) ou à sa fusion avec le [Roi Spirituel](../../../particularites/roi.md).
 
 | Schrift | Limite | Bonus |
 | --- | --- | --- |

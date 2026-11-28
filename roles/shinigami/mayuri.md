@@ -39,7 +39,7 @@ description: "Camp : Shinigami"
 >
 > Une information ratée ajoute **15 %** de chance à la suivante. Si une analyse ne donne aucune information, la prochaine a **10 %** de chance en plus sur chaque information.
 >
-> * **Lecture faussée** : [<mark style="color:purple;">**Ishida**</mark>](../hybride/ishida.md) apparaît toujours <mark style="color:red;">**Quincy**</mark> ; les solos et les duos apparaissent <mark style="color:green;">**Shinigami**</mark>.
+> * **Lecture faussée** : [<mark style="color:violet;">**Ishida**</mark>](../hybride/ishida.md) apparaît toujours <mark style="color:red;">**Quincy**</mark> ; les solos et les duos apparaissent <mark style="color:green;">**Shinigami**</mark>.
 
 ➜ <mark style="color:$success;">**Nikushibuki**</mark> • `Clic-Droit` • ⌚ : 10 minutes
 
@@ -55,7 +55,7 @@ description: "Camp : Shinigami"
 >
 > S'il meurt pendant le Bankai, il revient avec **5**<mark style="color:red;">**❤**</mark> en tout dans des particules vertes. Après **30 secondes**, il perd son Bankai et garde <mark style="color:$tint;">**Faiblesse I**</mark> définitivement.
 >
-> <mark style="color:red;">⚠ Ce Bankai ne peut pas être volé par un [Médaillon](../quincy/medaillon.md).</mark>
+> <mark style="color:red;">⚠ Ce Bankai ne peut pas être volé par un [Médaillon](../quincy/particularites/medaillon.md).</mark>
 
 {% endhint %}
 

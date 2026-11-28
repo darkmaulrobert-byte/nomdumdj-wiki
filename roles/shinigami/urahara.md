@@ -23,7 +23,7 @@ description: "Camp : Shinigami"
 
 > <mark style="color:green;">**Urahara**</mark> possède <mark style="color:cyan;">**Vitesse I**</mark> en permanence.
 >
-> Les joueurs à **2**<mark style="color:red;">**❤**</mark> ou moins apparaissent en surbrillance **rouge** pour lui seul.
+> Les joueurs à **2**<mark style="color:red;">**❤**</mark> ou moins apparaissent en [surbrillance](../../informations/lunar-client.md#surbrillance) **rouge** pour lui seul.
 >
 > Frapper avec **Benihime** un joueur à **2**<mark style="color:red;">**❤**</mark> ou moins l'**achève** : aucune seconde chance ni réanimation.
 
@@ -57,7 +57,7 @@ description: "Camp : Shinigami"
 >
 > **Benihime** détruit les blocs instantanément.
 >
-> <mark style="color:red;">⚠ Ce Bankai ne peut pas être volé par un [Médaillon](../quincy/medaillon.md).</mark>
+> <mark style="color:red;">⚠ Ce Bankai ne peut pas être volé par un [Médaillon](../quincy/particularites/medaillon.md).</mark>
 
 {% endhint %}
 

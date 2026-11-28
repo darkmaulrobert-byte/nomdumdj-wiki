@@ -1,6 +1,6 @@
 ---
 icon: paw
-description: "Camp : Arrancar"
+description: "Camp : Duo"
 ---
 
 # ▸ Grimmjow
@@ -9,9 +9,9 @@ description: "Camp : Arrancar"
 
 <p align="center"><mark style="color:$success;"><strong>»</strong></mark> <strong>IDENTITÉ</strong> <mark style="color:$success;"><strong>«</strong></mark></p>
 
-➜ <mark style="color:$success;">**Camp**</mark> • <mark style="color:blue;">**Arrancar**</mark>
+➜ <mark style="color:$success;">**Camp**</mark> • <mark style="color:blue;">**Duo**</mark>
 
-> Objectif : gagner en duo avec son partenaire <mark style="color:blue;">**Arrancar**</mark>.
+> Objectif : gagner en duo avec son partenaire.
 
 {% endhint %}
 

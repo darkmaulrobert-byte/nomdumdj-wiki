@@ -9,7 +9,7 @@ description: "Camp : Hybride"
 
 <p align="center"><mark style="color:$success;"><strong>»</strong></mark> <strong>IDENTITÉ</strong> <mark style="color:$success;"><strong>«</strong></mark></p>
 
-➜ <mark style="color:$success;">**Camp**</mark> • <mark style="color:purple;">**Hybride**</mark>
+➜ <mark style="color:$success;">**Camp**</mark> • <mark style="color:violet;">**Hybride**</mark>
 
 > Objectif : rejoindre les <mark style="color:green;">**Shinigami**</mark> ou les <mark style="color:red;">**Quincy**</mark>, puis gagner avec eux.
 
@@ -21,13 +21,13 @@ description: "Camp : Hybride"
 
 ➜ <mark style="color:$success;">**Effets**</mark> • `Passif`
 
-> <mark style="color:purple;">**Ishida**</mark> possède <mark style="color:cyan;">**Vitesse I**</mark> en permanence.
+> <mark style="color:violet;">**Ishida**</mark> possède <mark style="color:cyan;">**Vitesse I**</mark> en permanence.
 >
 > Tous les **5 impacts** sur un joueur, sa flèche suivante inflige **1**<mark style="color:red;">**❤**</mark> supplémentaire.
 
 ➜ <mark style="color:$success;">**Hybride**</mark> • `Passif`
 
-> <mark style="color:purple;">**Ishida**</mark> ne possède pas encore de camp. Le premier joueur qu'il tue décide du sien : s'il est <mark style="color:green;">**Shinigami**</mark>, il rejoint les <mark style="color:red;">**Quincy**</mark> et découvre [<mark style="color:red;">**Yhwach**</mark>](../quincy/yhwach.md) ; s'il est <mark style="color:red;">**Quincy**</mark>, il rejoint les <mark style="color:green;">**Shinigami**</mark> et découvre [<mark style="color:green;">**Ichigo**</mark>](../shinigami/ichigo.md).
+> <mark style="color:violet;">**Ishida**</mark> ne possède pas encore de camp. Le premier joueur qu'il tue décide du sien : s'il est <mark style="color:green;">**Shinigami**</mark>, il rejoint les <mark style="color:red;">**Quincy**</mark> et découvre [<mark style="color:red;">**Yhwach**</mark>](../quincy/yhwach.md) ; s'il est <mark style="color:red;">**Quincy**</mark>, il rejoint les <mark style="color:green;">**Shinigami**</mark> et découvre [<mark style="color:green;">**Ichigo**</mark>](../shinigami/ichigo.md).
 >
 > Sans choix à **90 minutes**, il rejoint un des deux camps au hasard. Son camp devient alors définitif.
 

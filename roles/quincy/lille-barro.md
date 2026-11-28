@@ -17,7 +17,7 @@ description: "Camp : Quincy"
 
 > <mark style="color:red;">**Lille Barro**</mark> connaît [<mark style="color:red;">**Jugram**</mark>](jugram.md) ou [<mark style="color:red;">**Yhwach**</mark>](yhwach.md) selon la composition, et peut découvrir un autre <mark style="color:red;">**Quincy**</mark> après **2 minutes** à ses côtés.
 >
-> Voir [Système de liste](liste-quincy.md).
+> Voir [Système de liste](particularites/liste-quincy.md).
 
 {% endhint %}
 
@@ -31,11 +31,11 @@ description: "Camp : Quincy"
 
 ➜ <mark style="color:$success;">**Vollständig**</mark> • `Passif`
 
-> Voir [Vollständig](vollstandig.md).
+> Voir [Vollständig](particularites/vollstandig.md).
 
 ➜ <mark style="color:$success;">**Médaillon**</mark> • `Passif`
 
-> Voir [Médaillon](medaillon.md).
+> Voir [Médaillon](particularites/medaillon.md).
 
 ➜ <mark style="color:$success;">**Objets**</mark> • `Inventaire`
 

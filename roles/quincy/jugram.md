@@ -17,7 +17,7 @@ description: "Camp : Quincy"
 
 > <mark style="color:red;">**Jugram**</mark> connaît [<mark style="color:red;">**Yhwach**</mark>](yhwach.md) et découvre les autres <mark style="color:red;">**Quincy**</mark> après **2 minutes** à leurs côtés.
 >
-> Voir [Système de liste](liste-quincy.md).
+> Voir [Système de liste](particularites/liste-quincy.md).
 
 {% endhint %}
 
@@ -35,11 +35,11 @@ description: "Camp : Quincy"
 
 ➜ <mark style="color:$success;">**Vollständig**</mark> • `Passif`
 
-> Voir [Vollständig](vollstandig.md).
+> Voir [Vollständig](particularites/vollstandig.md).
 
 ➜ <mark style="color:$success;">**Médaillon**</mark> • `Passif`
 
-> Voir [Médaillon](medaillon.md).
+> Voir [Médaillon](particularites/medaillon.md).
 
 {% endhint %}
 

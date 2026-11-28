@@ -2,7 +2,7 @@
 icon: skull
 ---
 
-# ▸ Arrancar
+# ▸ Duo
 
 <h3 align="center"><mark style="color:$success;"><strong>»</strong></mark> Personnages <mark style="color:$success;"><strong>«</strong></mark></h3>
 
